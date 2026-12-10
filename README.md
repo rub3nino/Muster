@@ -14,14 +14,14 @@
 
 ## Status
 
-This repository currently holds the **complete design system and every screen** as static HTML and CSS. No framework, no build step, no web fonts. The server (Rust + SQLite, single binary) is being ported onto this design next.
+This repository currently holds the **complete design system and every screen** as static HTML and CSS. No framework, no build step, no web fonts. The server (Rust + SQLite, single binary) lives in a separate private repository and is being ported onto this design.
 
 | Part | State |
 |---|---|
 | Design system (tokens, components, icons, logo) | ✅ ready |
 | All screens, desktop and phone, light and dark | ✅ ready |
 | Translations EN / IT / RO (600+ strings each) | ✅ ready |
-| Server: form, capacity, deposits, emails, audit log | 🚧 being ported |
+| Server: form, capacity, deposits, emails, audit log | Rust + SQLite single binary in a separate private repository; being ported onto this design |
 
 ## Try it
 
